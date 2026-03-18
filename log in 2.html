@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url("https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDduOGlvOXc0N282aDZpbGRqN3Q4eG4xZTRzZ3RreG40eW8yYm9uMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/rzeWnbH8Uc5Y4/giphy.gif");
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-attachment: fixed;
+      margin: 0;
+      height: 100vh;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: whitesmoke;
+    }
+
+    .login-box {
+      width: 350px;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.4);
+      border-radius: 25px;
+      border: 3px inset rgba(255, 255, 255, 0.3);
+      backdrop-filter: blur(15px);
+      box-sizing: border-box;
+    }
+
+    h3 {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    label {
+      display:block;
+      margin-bottom: 6px;
+      font-size: 14px;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 18px;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+      box-sizing: border-box;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      border-radius: 10px;
+      border: none;
+      background-color: #0d6efd;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #0b5ed7;
+    }
+
+    p {
+      text-align: center;
+      margin-top: 15px;
+      font-size: 14px;
+    }
+
+    a {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="login-box">
+    <h3>Login</h3>
+
+    <form action="./Recipe website.html" method="get">
+
+      <label>Username</label>
+      <input type="text" name="username" placeholder="Enter username" required>
+
+      <label>Password</label>
+      <input type="password" name="password" placeholder="Enter password" required>
+
+      <button type="submit">Log In</button>
+
+    </form>
+
+    <p>
+      Don’t have an account? <a href="./Form.html">Sign up</a>
+    </p>
+  </div>
+
+</body>
+</html>
